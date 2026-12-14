@@ -1,0 +1,9 @@
+{
+  "views": [
+    {"view": "level", "minModules": 30, "models": ["M467E"]}
+  ],
+  "rust": {"crates": ["wbs-expander"]},
+  "api": [
+    {"path": "/api/racks", "keys": ["modules", "racks"]}
+  ]
+}
