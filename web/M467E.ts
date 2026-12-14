@@ -24,21 +24,26 @@ import { dotName } from '../../src/views/xtm/lib/dot-name';
 /** The width of the panel and its centre line, mm; the left and right columns. Why: one module wide, as the M467. */
 const W = 55.49, C = W / 2, L = 15, R = 40.5;
 
+/**
+ * The knob caps, one colour per kind of parameter, the same on every new DSP face (user, 2026-12-13: "give the
+ * parameters coloured knob caps"): time yellow, level / mix / threshold white, feedback red, rate / depth green,
+ * frequency amber; ratio, range and pan stay black (shape, like Q on the equalisers).
+ */
 /** The M467E panel. Why: the faces are data (src/modules/insert-face.ts). */
 const PANEL: Panel = {
   w: W, top: 196, bottom: 20,
   items: [
     { kind: 'html', key: 'label', at: [C, 186], w: 52 },
     { kind: 'html', key: 'thld', at: [C, 174], w: 52 },
-    { kind: 'knob', key: 'thld_db', label: 'THRESHOLD', at: [C, 150], d: 18, barrel: true, min: -80, max: 0, step: 0.5, unit: 'dBFS', ticks: 9, scale: [[-80, '-80'], [-60, '-60'], [-40, '-40'], [-20, '-20'], [0, '0']] },
+    { kind: 'knob', key: 'thld_db', cap: 'white', label: 'THRESHOLD', at: [C, 150], d: 18, barrel: true, min: -80, max: 0, step: 0.5, unit: 'dBFS', ticks: 9, scale: [[-80, '-80'], [-60, '-60'], [-40, '-40'], [-20, '-20'], [0, '0']] },
     { kind: 'text', at: [C, 130], s: 'THRESHOLD dBFS', size: 2 },
     { kind: 'knob', key: 'ratio', label: 'RATIO', at: [L, 114], d: 12, min: 1.5, max: 4, step: 0.1, unit: ':1', ticks: 6, scale: [[1.5, '1.5'], [2, '2'], [3, '3'], [4, '4']] },
     { kind: 'text', at: [L, 102], s: 'RATIO 1:', size: 2 },
     { kind: 'knob', key: 'range_db', label: 'RANGE', at: [R, 114], d: 12, min: 0, max: 80, step: 1, unit: 'dB', ticks: 5, scale: [[0, '0'], [40, '40'], [80, '80']] },
     { kind: 'text', at: [R, 102], s: 'RANGE dB', size: 2 },
-    { kind: 'knob', key: 'attack_ms', label: 'ATTACK', at: [L, 88], d: 10, min: 0.1, max: 50, log: true, step: 0.1, unit: 'ms', ticks: 5, scale: [[0.1, '.1'], [50, '50']] },
+    { kind: 'knob', key: 'attack_ms', cap: 'yellow', label: 'ATTACK', at: [L, 88], d: 10, min: 0.1, max: 50, log: true, step: 0.1, unit: 'ms', ticks: 5, scale: [[0.1, '.1'], [50, '50']] },
     { kind: 'text', at: [L, 78], s: 'ATT ms', size: 2 },
-    { kind: 'knob', key: 'release_ms', label: 'RELEASE', at: [R, 88], d: 10, min: 10, max: 2000, log: true, step: 1, unit: 'ms', ticks: 5, scale: [[10, '10'], [2000, '2k']] },
+    { kind: 'knob', key: 'release_ms', cap: 'yellow', label: 'RELEASE', at: [R, 88], d: 10, min: 10, max: 2000, log: true, step: 1, unit: 'ms', ticks: 5, scale: [[10, '10'], [2000, '2k']] },
     { kind: 'text', at: [R, 78], s: 'RLS ms', size: 2 },
     // what it takes on the small square VU (as the M466P's GR)
     { kind: 'vu', at: [C, 55], w: 34, h: 24, meter: 'vu', square: true },
