@@ -11,12 +11,12 @@
       "engine": { "plugin": "racks", "device": "M467E.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
-        "PUSH the bottom screw. PICK the source.",
+        "PUSH the bottom screw.",
+        "PICK the source at RECEIVER.",
         "PUSH the screw again to close it.",
         "PUSH EXP until its lamp lights.",
         "TURN THRESHOLD just above the room noise.",
         "TURN RATIO up for deeper pauses.",
-        "TURN RANGE for the most it takes.",
         "WATCH OPEN. It goes out in pauses."
       ]
     }

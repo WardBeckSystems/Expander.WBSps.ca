@@ -36,12 +36,12 @@ Hold the model number M467E for 0.6 s: the board opens.
 <!-- made:use -->
 Open the XTM at [#level-3](https://xtm.wbsps.ca/#level-3). The [Ward-Beck Audio Tap](https://github.com/WardBeckSystems/Ward-Beck-Audio-Tap) must run on the same computer.
 
-1. PUSH the bottom screw. PICK the source.
-2. PUSH the screw again to close it.
-3. PUSH EXP until its lamp lights.
-4. TURN THRESHOLD just above the room noise.
-5. TURN RATIO up for deeper pauses.
-6. TURN RANGE for the most it takes.
+1. PUSH the bottom screw.
+2. PICK the source at RECEIVER.
+3. PUSH the screw again to close it.
+4. PUSH EXP until its lamp lights.
+5. TURN THRESHOLD just above the room noise.
+6. TURN RATIO up for deeper pauses.
 7. WATCH OPEN. It goes out in pauses.
 <!-- /made:use -->
 
