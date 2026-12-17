@@ -3,7 +3,7 @@
 <!-- made:top -->
 | Module | What it does | Live module | Archive document | Core code |
 |---|---|---|---|---|
-| **M467E Expander** | SOFTENS ROOM NOISE BETWEEN WORDS | [#level-3](https://xtm.wbsps.ca/#level-3) | new; from [M467](https://github.com/WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module) | [wbs-expander](https://github.com/WardBeckSystems/Expander.WBSps.ca/tree/main/rust/src) |
+| **M467E Expander** | SOFTENS ROOM NOISE BETWEEN WORDS | [#level-3](https://xtm.wbsps.ca/#level-3) | new; from [M467](https://github.com/WardBeckSystems/MODULES.DYNAMICS.M467-Noise-Gate-and-Meter-Module) | [wbs-expander](https://github.com/WardBeckSystems/M467E-Expander.WBSps.ca/tree/main/rust/src) |
 <!-- /made:top -->
 
 A downward expander for the Ward-Beck XTM and the Ward-Beck Audio Tap: it softens room noise between words without a gate's open and shut. Under THRESHOLD every dB the input falls becomes RATIO dB at the output (1:2: 10 dB under leaves 20 dB under), never more than RANGE.
@@ -145,7 +145,7 @@ All of them, with their values now: `GET /api/params`.
 <!-- made:hooks -->
 ### DSP and engine
 
-Crate [`wbs-expander`](https://github.com/WardBeckSystems/Expander.WBSps.ca/tree/main/rust/src). The code states no latency.
+Crate [`wbs-expander`](https://github.com/WardBeckSystems/M467E-Expander.WBSps.ca/tree/main/rust/src). The code states no latency.
 
 | Public item | What it does |
 |---|---|
@@ -182,7 +182,7 @@ In `Cargo.toml`:
 
 ```toml
 [dependencies]
-wbs-expander = { git = "https://github.com/WardBeckSystems/Expander.WBSps.ca" }
+wbs-expander = { git = "https://github.com/WardBeckSystems/M467E-Expander.WBSps.ca" }
 ```
 
 The example [rust/examples/use_it.rs](rust/examples/use_it.rs):

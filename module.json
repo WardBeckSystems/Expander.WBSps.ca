@@ -7,7 +7,7 @@
       "view": "level",
       "archive": null,
       "from": "M467",
-      "core": { "repo": "WardBeckSystems/Expander.WBSps.ca", "path": "rust/src", "crate": "wbs-expander" },
+      "core": { "repo": "WardBeckSystems/M467E-Expander.WBSps.ca", "path": "rust/src", "crate": "wbs-expander" },
       "engine": { "plugin": "racks", "device": "M467E.*" },
       "io": { "in": "audio", "out": "audio" },
       "guide": [
