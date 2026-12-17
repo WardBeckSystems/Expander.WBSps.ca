@@ -67,7 +67,7 @@ Meters: `gr_db` (the GR VU), `env_db`, `open` (under 1 dB taken), `lamp`.
 | M467E | in | any MXL flow (RECEIVER) | 1 … 64 | the rate of the flow |
 | M467E | out | `wbs-rack-m467e`, named `<source>.Expanded` | as the input | as the input |
 
-Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m467e/thld_db` is `GetRacksM467eThldDb` and `SetRacksM467eThldDb`.
+Control by a protocol: each line of [Parameters](#parameters) has the same path in NMOS IS-12, NMOS IS-07 (a tally), Ember+ and SMPTE ST 2138. By RPC, `racks/m467e/thld_db` is `GetRacksM467eThldDb` and `SetRacksM467eThldDb`; by OSC, the address `/racks/m467e/thld_db`.
 <!-- /made:io -->
 
 ## API
