@@ -43,9 +43,9 @@ const PANEL: Panel = {
     { kind: 'knob', key: 'range_db', label: 'RANGE', at: [R, 114], d: 12, min: 0, max: 80, step: 1, unit: 'dB', ticks: 5, scale: [[0, '0'], [40, '40'], [80, '80']] },
     { kind: 'text', at: [R, 102], s: 'RANGE dB', size: 2 },
     { kind: 'knob', key: 'attack_ms', cap: 'yellow', label: 'ATTACK', at: [L, 88], d: 10, min: 0.1, max: 50, log: true, step: 0.1, unit: 'ms', ticks: 5, scale: [[0.1, '.1'], [50, '50']] },
-    { kind: 'text', at: [L, 78], s: 'ATT ms', size: 2 },
+    { kind: 'text', at: [L, 76.2], s: 'ATT ms', size: 2 },
     { kind: 'knob', key: 'release_ms', cap: 'yellow', label: 'RELEASE', at: [R, 88], d: 10, min: 10, max: 2000, log: true, step: 1, unit: 'ms', ticks: 5, scale: [[10, '10'], [2000, '2k']] },
-    { kind: 'text', at: [R, 78], s: 'RLS ms', size: 2 },
+    { kind: 'text', at: [R, 76.2], s: 'RLS ms', size: 2 },
     // what it takes on the small square VU (as the M466P's GR)
     { kind: 'vu', at: [C, 55], w: 34, h: 24, meter: 'vu', square: true },
     { kind: 'led', label: 'OPEN (taking under 1 dB)', at: [L, 33], colour: 'green', meter: 'open' },

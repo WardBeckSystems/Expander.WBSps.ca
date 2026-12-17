@@ -1,0 +1,24 @@
+{
+  "modules": [
+    {
+      "model": "M467E",
+      "name": "Expander",
+      "does": "SOFTENS ROOM NOISE BETWEEN WORDS",
+      "view": "level",
+      "archive": null,
+      "from": "M467",
+      "core": { "repo": "WardBeckSystems/Expander.WBSps.ca", "path": "rust/src", "crate": "wbs-expander" },
+      "engine": { "plugin": "racks", "device": "M467E.*" },
+      "io": { "in": "audio", "out": "audio" },
+      "guide": [
+        "PUSH the bottom screw to open RECEIVER.",
+        "PICK the source at RECEIVER.",
+        "SET EXP in.",
+        "TURN THRESHOLD just above the room noise.",
+        "TURN RATIO up for deeper pauses.",
+        "TURN RANGE for the most it takes.",
+        "WATCH OPEN. It goes out in pauses."
+      ]
+    }
+  ]
+}

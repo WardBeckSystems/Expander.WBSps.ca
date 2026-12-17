@@ -5,6 +5,11 @@ A downward expander for the Ward-Beck XTM and the Ward-Beck Audio Tap: it soften
 The M467 Noise Gate family, E for expander. From the DSP Modules Audit of 2026-12-13 (2026|59), item 3.1
 ([XTM.WBSps.ca#138](https://github.com/WardBeckSystems/XTM.WBSps.ca/issues/138)); it stands in the XTM's LEVEL bucket 3 (PROCESSING ▸ LEVEL), five beside five M466R.
 
+## On a job
+
+Put it on a microphone in a noisy room, before the compressor or the leveler, so that they do not lift the noise.
+Set THRESHOLD just above the room noise. When the first letters of a word get lost, lower THRESHOLD or ATTACK.
+
 ## Controls
 
 | Control | Range | What it does |
@@ -31,6 +36,7 @@ Meters: `gr_db` (the GR VU), `env_db`, `open` (under 1 dB taken), `lamp`.
   insert `M467E`; the Audio Tap runs it in its buckets (`/api/racks`, ids `M467E`, `M467E.2` …, output
   `<source>.Expanded`).
 - `web/M467E.ts`: the face, for the XTM.
+- [rust/examples/use_it.rs](rust/examples/use_it.rs): the module in your own Rust program.
 - [TEST.md](TEST.md), [test/module-test.json](test/module-test.json): the tests.
 
 ## Licence

@@ -22,11 +22,15 @@
 
 use serde_json::{json, Map, Value};
 
-/// The ranges of the controls. Why: `set` checks each against them, and the face draws them.
+/// THRESHOLD, dBFS: lowest and highest. Why: `set` checks each control against its range, and the face draws them.
 pub const THLD_DB: (f32, f32) = (-80.0, 0.0);
+/// RATIO: dB out for each dB in under THRESHOLD (1:1.5 … 1:4).
 pub const RATIO: (f32, f32) = (1.5, 4.0);
+/// RANGE, dB: the most it takes.
 pub const RANGE_DB: (f32, f32) = (0.0, 80.0);
+/// ATTACK, ms: how fast it opens.
 pub const ATTACK_MS: (f32, f32) = (0.1, 50.0);
+/// RELEASE, ms: how fast it closes.
 pub const RELEASE_MS: (f32, f32) = (10.0, 2000.0);
 /// How fast the gain-reduction meter falls back, dB/s. Why: a face that reads every 100 ms must still see a dip.
 const FALL_DB_S: f32 = 40.0;
